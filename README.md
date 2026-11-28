@@ -39,7 +39,7 @@ Creator campaigns for e-commerce brands: briefs, applications, affiliate commiss
 
 ### Execution OS
 
-At Ascendancy, I built an internal workspace for meetings, projects, finance, travel, and CRM with **30 connected apps**, AI workflows, and MCP.
+I built an internal workspace for meetings, projects, finance, travel, and CRM with **30 connected apps**, AI workflows, and MCP.
 
 ## GeoBlender
 
