@@ -73,7 +73,9 @@ I built an internal workspace for meetings, projects, finance, travel, and CRM w
 
 ## Hackathons
 
-I’ve competed, mentored, judged, and organized. At [SoberaníaTech](https://www.aif.gob.ar/la-agencia-de-innovacion-reconocio-al-desarrollador-argentino-martin-pulitano/), I judged projects from Tierra del Fuego and spoke about building for accessibility.
+**I’ve served as a judge at four hackathons:** [SoberaníaTech](https://www.aif.gob.ar/la-agencia-de-innovacion-reconocio-al-desarrollador-argentino-martin-pulitano/) (Tierra del Fuego), [NASA Space Apps Challenge](https://es.linkedin.com/posts/martin-ezequiel-pulitano_mi-primera-vez-en-el-sur-fue-en-caleta-olivia-activity-7530974404596600832-yqnd) (Caleta Olivia), HackaTwin, and the [AI Policy Design Sprint](https://www.linkedin.com/posts/martin-ezequiel-pulitano_hackathon-aipolicy-ai-activity-7450311153630679040-DCux) at UCEMA.
+
+I also mentored teams in Caleta Olivia and spoke about building for accessibility at SoberaníaTech.
 
 <details>
 <summary><strong>Selected hackathon results</strong></summary>
