@@ -3,7 +3,7 @@
 <h3 align="center">I’m building FEEL</h3>
 
 <p align="center">
-  A wearable that uses touch and voice to help blind and low-vision people get where they want to go.
+  I want blind and low-vision people to be able to go somewhere new and find their own way.
 </p>
 
 <p align="center">
@@ -21,9 +21,9 @@
 
 ## FEEL
 
-We built FEEL’s first version at HackHarvard, where our team won **First Place Overall**. I worked on voice control, the Bluetooth link between the app and the ESP32, and hardware assembly.
+FEEL is a hands-free wearable that guides with touch and voice, alongside a cane. We’re starting with finding the right entrance and getting back on track after a stop. We’re setting up a space at Instituto Román Rosell in Argentina to develop and test it with blind and low-vision people.
 
-I’m now building a hands-free belt. We’re starting with two everyday problems: finding the right entrance and getting back on track after a stop. FEEL is designed to work alongside a cane or the mobility aid someone already uses. We’re setting up a space at Instituto Román Rosell in Argentina to develop and test it with blind and low-vision people.
+At HackHarvard, I worked on voice control, Bluetooth, and ESP32 hardware assembly. That first build won **First Place Overall**.
 
 [HackHarvard build and demo](https://devpost.com/software/feel-the-room-in-your-palm) · [Original hardware and code](https://github.com/MartinPuli/feel)
 
@@ -31,21 +31,19 @@ I’m now building a hands-free belt. We’re starting with two everyday problem
 
 ### [Warden](https://github.com/Wardenlabs/warden)
 
-Warden gives teams control over what employees send to AI assistants. Admins write rules in plain language; Warden checks prompts and attached documents with local models before forwarding allowed content to the chosen assistant. It can block a request or hold it for human review, and records which rule led to each decision. Policy analysis stays on the gateway. It includes offline document parsing and OCR, plus an admin console for reviewing decisions and adjusting rules.
-
-**1st place among 151 projects at Aleph, August 2026.** I kept developing it after the hackathon.
+A local AI gateway that checks prompts and attachments against rules written in plain language. It runs OCR locally, blocks or holds requests for review, and shows which rule fired. **First of 151 projects at Aleph, August 2026.**
 
 ### [Kool](https://www.joinkool.co/)
 
-I worked on the platform that helps e-commerce brands work with creators: campaign briefs, applications, affiliate links, commissions, and gifting.
+Creator campaigns for e-commerce brands: briefs, applications, affiliate commissions, and gifting.
 
 ### Execution OS
 
-As Executive Assistant to Kamron Palizban at Ascendancy, I built an internal workspace for meetings, projects, accounting, travel, and CRM. It brings together **30 connected apps**, AI pipelines, and an MCP server.
+At Ascendancy, I built an internal workspace for meetings, projects, finance, travel, and CRM with **30 connected apps**, AI workflows, and MCP.
 
 ## GeoBlender
 
-Give **[GeoBlender](https://github.com/MartinPuli/geoblender)** a place name or a Google Maps link in **a single prompt**, and it builds an editable Blender scene. Codex handles the modeling and render checks through Blender MCP. I built it during **OpenAI Build Week**.
+**[GeoBlender](https://github.com/MartinPuli/geoblender)** turns a place name or Google Maps link into an editable Blender scene using Codex and Blender MCP. Built at **OpenAI Build Week**.
 
 **[▶ Watch the 2-minute demo](https://youtu.be/SiVsczk-1vw)**
 
@@ -64,18 +62,18 @@ Give **[GeoBlender](https://github.com/MartinPuli/geoblender)** a place name or 
 <details>
 <summary><strong>More projects</strong></summary>
 
-- **[Nomos](https://github.com/MartinPuli/nomos)**: a marketplace prototype for specialist AI teams. It splits a goal into subtasks and routes each one to a Claude model based on complexity.
-- **My Second Brain**: LLM skills that ingest sources, answer questions, and maintain a personal Obsidian wiki.
+- **[Nomos](https://github.com/MartinPuli/nomos)**: splits a goal across specialist AI agents and routes tasks by complexity.
+- **My Second Brain**: Agent skills for maintaining and querying an Obsidian wiki.
 - **Subte Duel**: two-player Tron on the Buenos Aires subway, under **50 KB** for Platanus Hack 26.
 - **Beexoccer**: a football mini app for Beexo Wallet.
-- **Privium**: a marketplace connecting residents, communities, and service providers in private neighborhoods.
-- **SubiteYa**: a workspace for creators to organize their video content and analyze its performance.
+- **Privium**: a services marketplace for private neighborhoods.
+- **SubiteYa**: video organization and analytics for creators.
 
 </details>
 
 ## Hackathons
 
-Our team won **First Place Overall and Hardware for Good at HackHarvard 2026** with FEEL, and **Best Hardware Hack at Cal Hacks 13.0** with FortWatch. I’ve also been a mentor, judge, and organizer. At [SoberaníaTech](https://www.aif.gob.ar/la-agencia-de-innovacion-reconocio-al-desarrollador-argentino-martin-pulitano/), I judged projects from Tierra del Fuego and gave a talk on building for accessibility.
+I’ve competed, mentored, judged, and organized. At [SoberaníaTech](https://www.aif.gob.ar/la-agencia-de-innovacion-reconocio-al-desarrollador-argentino-martin-pulitano/), I judged projects from Tierra del Fuego and spoke about building for accessibility.
 
 <details>
 <summary><strong>Selected hackathon results</strong></summary>
@@ -98,9 +96,7 @@ Our team won **First Place Overall and Hardware for Good at HackHarvard 2026** w
 
 ## Experience & education
 
-At **Galo AI**, I built OCR and LLM pipelines for customer orders and distributor ERP integrations. Before that, I worked on Java/Spring Boot software for **BBVA and Volkswagen Financial Services** at Script S.A., and on COBOL banking systems at Sistemas Activos.
-
-I'm studying **Computer Engineering at UCEMA**, with a **9.64/10 GPA**. English C1.
+**Galo AI:** OCR and LLM pipelines for orders and distributor ERPs. **Script S.A.:** Java and Spring Boot for BBVA and Volkswagen Financial Services. **Sistemas Activos:** COBOL banking systems. **English:** C1.
 
 ## Tools & technologies
 
