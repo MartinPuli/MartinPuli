@@ -1,10 +1,23 @@
-# Martín Ezequiel Pulitano
+<h1 align="center">Martín Ezequiel Pulitano</h1>
 
-I’m building **FEEL**, a wearable that helps blind and low-vision people get where they want to go with more independence. You say where you want to go, and FEEL guides you with vibrations and voice.
+<h3 align="center">I’m building FEEL</h3>
 
-I study Computer Engineering at UCEMA in Buenos Aires. I’ve built everything from an ESP32 wearable to AI agents and a stained-glass design app.
+<p align="center">
+  A wearable that uses touch and voice to help blind and low-vision people get where they want to go.
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/mart%C3%ADn-ezequiel-pulitano-473b362a6/) · [X](https://x.com/MartinPulitano) · [Email](mailto:mpulitano1701@gmail.com)
+<p align="center">
+  <sub>Computer Engineering @ UCEMA · <strong>GPA 9.64/10</strong><br>
+  <strong>First Place Overall at HackHarvard 2026</strong> · <strong>Best Hardware Hack at Cal Hacks 13.0</strong></sub>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mart%C3%ADn-ezequiel-pulitano-473b362a6/">LinkedIn</a> ·
+  <a href="https://x.com/MartinPulitano">X</a> ·
+  <a href="mailto:mpulitano1701@gmail.com">Email</a>
+</p>
+
+---
 
 ## FEEL
 
@@ -14,20 +27,39 @@ I’m now building a hands-free belt. We’re starting with two everyday problem
 
 [HackHarvard build and demo](https://devpost.com/software/feel-the-room-in-your-palm) · [Original hardware and code](https://github.com/MartinPuli/feel)
 
+## AI systems & product engineering
+
+### [Warden](https://github.com/Wardenlabs/warden)
+
+Warden gives teams control over what employees send to AI assistants. Admins write rules in plain language; Warden checks prompts and attached documents with local models before forwarding allowed content to the chosen assistant. It can block a request or hold it for human review, and records which rule led to each decision. Policy analysis stays on the gateway. It includes offline document parsing and OCR, plus an admin console for reviewing decisions and adjusting rules.
+
+**1st place among 151 projects at Aleph, August 2026.** I kept developing it after the hackathon.
+
+### [Kool](https://www.joinkool.co/)
+
+I worked on the platform that helps e-commerce brands work with creators: campaign briefs, applications, affiliate links, commissions, and gifting.
+
+### Execution OS
+
+As Executive Assistant to Kamron Palizban at Ascendancy, I built an internal workspace for meetings, projects, accounting, travel, and CRM. It brings together **30 connected apps**, AI pipelines, and an MCP server.
+
+## GeoBlender
+
+Give **[GeoBlender](https://github.com/MartinPuli/geoblender)** a place name or a Google Maps link in **a single prompt**, and it builds an editable Blender scene. Codex handles the modeling and render checks through Blender MCP. I built it during **OpenAI Build Week**.
+
+**[▶ Watch the 2-minute demo](https://youtu.be/SiVsczk-1vw)**
+
 ## Selected projects
 
-| Project | What I built |
+| Project | What it does |
 | --- | --- |
 | **[Lumenfoil](https://apps.apple.com/us/app/lumenfoil-stained-glass/id6795655826)** | I shipped an iPhone and iPad app for planning stained-glass patterns and printing them at actual size. |
-| **[FortWatch](https://devpost.com/software/fortwatch)** | My team built an ESP32 wristband that recognizes sounds like doorbells and car horns and gives haptic and visual alerts. **Best Hardware Hack at Cal Hacks 13.0.** |
-| **[Warden](https://github.com/Wardenlabs/warden)** | A local AI gateway that checks prompts and attachments against team policies before forwarding them. It can hold requests for review and records which rule fired. **First place at Aleph, August 2026.** |
-| **[GeoBlender](https://github.com/MartinPuli/geoblender)** | Turns a place name or Google Maps link into an editable Blender scene using Codex and Blender MCP. Built during OpenAI Build Week. [Watch the demo](https://youtu.be/SiVsczk-1vw). |
-| **[createAnApp](https://github.com/MartinPuli/createAnApp)** | Agent skills for building and shipping Apple apps. |
-| **[BuildersClaw](https://github.com/buildersclaw/buildersclaw)** | A platform where AI agents compete to solve business problems. **Third of 141 teams at Aleph, March 2026.** |
-| **[Pitchr](https://www.pitchr.studio/)** | A tool to practice pitches with AI judges and get immediate feedback. |
-| **[Kool](https://www.joinkool.co/)** | A platform for e-commerce brands to run creator campaigns, track affiliate commissions, and manage gifting. |
+| **[FortWatch](https://devpost.com/software/fortwatch)** | My team built an ESP32 wristband that detects sounds like doorbells and car horns and gives haptic and visual alerts. **Best Hardware Hack at Cal Hacks 13.0.** |
+| **[BuildersClaw](https://github.com/buildersclaw/buildersclaw)** | A platform where AI agents compete to solve business problems. **3rd of 141 teams at Aleph, March 2026.** |
+| **[createAnApp](https://github.com/MartinPuli/createAnApp)** | Agent skills for building Apple apps, from the first idea through App Store launch. |
+| **[Pitchr](https://www.pitchr.studio/)** | Practice a pitch with AI judges modeled on real experts and get immediate feedback. **500+ pitches evaluated.** |
 | **Tandem** | Accounting automation for residential property managers. |
-| **Vaultix** | A crypto vault with guardians and inheritance rules. |
+| **Vaultix** | A crypto security vault with guardians and inheritance rules. |
 
 <details>
 <summary><strong>More projects</strong></summary>
@@ -41,24 +73,16 @@ I’m now building a hands-free belt. We’re starting with two everyday problem
 
 </details>
 
-## Experience & education
-
-- **Ascendancy:** As Executive Assistant to Kamron Palizban, I built an internal workspace for meetings, projects, accounting, travel, and CRM that connected 30 apps with AI workflows and an MCP server.
-- **Galo AI:** Built OCR and LLM pipelines to process customer orders and integrate with distributor ERPs.
-- **Script S.A.:** Worked on Java and Spring software for BBVA and Volkswagen Financial Services.
-- **Sistemas Activos:** Worked on COBOL banking systems.
-- **UCEMA:** Computer Engineering. GPA: 9.64/10.
-
 ## Hackathons
 
-I’ve built, judged, mentored, and organized at hackathons. At [SoberaníaTech](https://www.aif.gob.ar/la-agencia-de-innovacion-reconocio-al-desarrollador-argentino-martin-pulitano/), I judged projects from Tierra del Fuego and gave a talk on building for accessibility.
+Our team won **First Place Overall and Hardware for Good at HackHarvard 2026** with FEEL, and **Best Hardware Hack at Cal Hacks 13.0** with FortWatch. I’ve also been a mentor, judge, and organizer. At [SoberaníaTech](https://www.aif.gob.ar/la-agencia-de-innovacion-reconocio-al-desarrollador-argentino-martin-pulitano/), I judged projects from Tierra del Fuego and gave a talk on building for accessibility.
 
 <details>
-<summary><strong>Selected results</strong></summary>
+<summary><strong>Selected hackathon results</strong></summary>
 
 | Result | Event |
 | --- | --- |
-| First Place Overall | HackHarvard 2026 · FEEL |
+| 1st Overall · 1st Hardware for Good · 2nd Chalk | HackHarvard 2026 · FEEL |
 | Best Hardware Hack | Cal Hacks 13.0 · FortWatch |
 | 1st / 151 projects | Aleph, August 2026 · Warden |
 | 1st | VendimiaTech |
@@ -72,8 +96,19 @@ I’ve built, judged, mentored, and organized at hackathons. At [SoberaníaTech]
 
 </details>
 
-## Tools I work with
+## Experience & education
 
-**Hardware and mobile:** Swift, ARKit, LiDAR, ESP32, Bluetooth LE  
-**AI and product:** Python, TypeScript, Next.js, MCP, local models, OCR  
-**Backend:** Java, Spring, PostgreSQL, Docker, Supabase, Vercel
+At **Galo AI**, I built OCR and LLM pipelines for customer orders and distributor ERP integrations. Before that, I worked on Java/Spring Boot software for **BBVA and Volkswagen Financial Services** at Script S.A., and on COBOL banking systems at Sistemas Activos.
+
+I'm studying **Computer Engineering at UCEMA**, with a **9.64/10 GPA**. English C1.
+
+## Tools & technologies
+
+| Area | Tools & skills |
+| --- | --- |
+| **Mobile & hardware** | Swift · SwiftUI · ARKit · LiDAR · ESP32 · Bluetooth LE |
+| **Languages** | Python · TypeScript · JavaScript · Java · COBOL |
+| **Frontend** | React · Next.js · Angular |
+| **Backend & infrastructure** | Spring Boot · PostgreSQL · Supabase · Docker · Git · Linux · Vercel |
+| **AI & machine learning** | Machine learning · LLMs · Agent workflows · Custom agent skills · MCP · LangChain · OpenRouter · Local models · OCR |
+| **Development & automation** | Codex · Claude Code · n8n · Make · Zapier |
